@@ -1,0 +1,7 @@
+.env
+*.env
+dados/
+estado.json
+ofertas-manuais.json
+__pycache__/
+*.pyc
